@@ -9,3 +9,5 @@ To Do list:
   * Update battery to be an image
   * Locale support, see http://forums.getpebble.com/discussion/comment/132613/#Comment_132613
   * Add shake/tap for show seconds
+
+App store link https://apps.getpebble.com/en_US/application/556a4727da4c418e7800006f
