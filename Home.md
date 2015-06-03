@@ -7,4 +7,5 @@ To Do list:
       * http://forums.getpebble.com/discussion/9495/sdk2-beta3-pebble-openurl-data-works-on-ios-but-not-on-android and https://github.com/tomgidden/pebble-beebwatch/blob/os2/src/js/pebble-js-app.src.js
       * https://code.google.com/p/pebble-autoconfig/
   * Update battery to be an image
+  * Locale support, see http://forums.getpebble.com/discussion/comment/132613/#Comment_132613
   * Add shake/tap for show seconds
