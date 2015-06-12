@@ -7,7 +7,7 @@ To Do list:
       * https://github.com/bertfreudenberg/PebbleONE
       * http://forums.getpebble.com/discussion/9495/sdk2-beta3-pebble-openurl-data-works-on-ios-but-not-on-android and https://github.com/tomgidden/pebble-beebwatch/blob/os2/src/js/pebble-js-app.src.js
       * https://code.google.com/p/pebble-autoconfig/
-  * Improve Bluetooth support using an image of some kind png or path/line drawing (connected/disconnected and if there is a way airplane mode status http://forums.getpebble.com/discussion/21262/airplane-mode-bt-indication)
+  * Improve Bluetooth support using an image of some kind; png or path/line drawing (connected/disconnected and if there is a way airplane mode status http://forums.getpebble.com/discussion/21262/airplane-mode-bt-indication)
   * Update battery to be an image (or line/path drawing
 
 App store link https://apps.getpebble.com/en_US/application/556a4727da4c418e7800006f
