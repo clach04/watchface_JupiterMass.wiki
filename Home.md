@@ -1,6 +1,6 @@
 To Do list:
 
-  * add icon (mono and color)
+  * add icon (mono and color) DONE but pish from CloudPebble removed config source code so this can't be checked off yet
   * Locale support, see http://forums.getpebble.com/discussion/comment/132613/#Comment_132613
   * Add shake/tap for show seconds
   * Config support is implemented for font color for time and date (based on https://github.com/clach04/pebAppConfig and http://developer.getpebble.com/tools/color-picker/#0000FF). Ideas:
