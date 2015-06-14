@@ -7,6 +7,9 @@ To Do list:
       * disable vibrate on Bluetooth disconnect
       * inverted mode for mono (https://forums.getpebble.com/discussion/21340/sdk3-how-would-you-adapt-config-page-on-the-phone-according-to-pebble-type-b-w-vs-color, also see InvertLayer in https://github.com/ygalanter/EffectLayer)
       * config withOUT a webserver, see:
+          * without jQuery
+              * https://github.com/ewedel/pebble-sunclock/blob/master/config/config.html
+              * zeptojs http://forums.getpebble.com/discussion/22557/ios-error-calling-pebble-openurl-is-not-supported-outside-of-a-showconfiguration-event
           * https://github.com/bertfreudenberg/PebbleONE
           * http://forums.getpebble.com/discussion/9495/sdk2-beta3-pebble-openurl-data-works-on-ios-but-not-on-android and https://github.com/tomgidden/pebble-beebwatch/blob/os2/src/js/pebble-js-app.src.js
           * https://code.google.com/p/pebble-autoconfig/
